@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: "Rubik";
+}
+
+header {
+    padding: 20px 0;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.container {
+    max-width: 1171px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.header__link {
+    font-size: 18px;
+    font-weight: 500;
+    color: grey;
+    transition: 0.5s ease-in-out;
+}
+
+.header__link:hover {
+    color: rgba(255, 104, 56, 1);
+}
+
+.header__btn {
+    width: 120px;
+    background-color: rgba(255, 104, 56, 1);
+    padding: 14px;
+    color: whitesmoke;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    background-repeat: 5px;
+    border: 1px solid transparent;
+    box-shadow: 1px solid transparent;
+    transition: 0.5s ease-in-out;
+    border-radius: 5px;
+}
+
+.header__btn:hover {
+    background-color: transparent;
+    color: #ff6838;
+    border: 1px solid #ff6838;
+}
+
+span {
+    color: #ff6838;
+}
+
+.hero__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.hero__btn {
+    width: 163px;
+    padding: 13px;
+    background-color: #ff6838;
+    border: none;
+    margin-top: 44px;
+    border-radius: 5px;
+    color: whitesmoke;
+    font-weight: 163;
+    transition: 0.5s ease-in-out;
+}
+
+h1 {
+    font-size: 66px;
+    font-weight: 500;
+}
+
+.hero__text {
+    color: rgba(54, 56, 83, 1);
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.hero__btn:hover {
+    background-color: transparent;
+    color: #ff6838;
+    border: 1px solid #ff6838;
+}
+
+.stay {
+    color: #ff6838;
+}
+.hero2{
+    margin: 200px;
+}
+
+.hero__h1 {
+    font-size: 66px;
+    font-weight: 500;
+}
+
+.ttext {
+    color: rgba(54, 56, 83, 1);
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 95px;
+}
+
+.wrapper2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero2__btn {
+    background-color: #ff6838;
+    width: 176px;
+    color: whitesmoke;
+    padding: 14px;
+    border: none;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-left-radius: 30px;
+    margin-top: 141px;
+}
+h2{
+    text-align: center;
+}
+.pop{
+    display: block;
+
+}
+.div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero4{
+    margin: 100px;
+}
